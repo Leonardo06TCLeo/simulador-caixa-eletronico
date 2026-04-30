@@ -1,0 +1,19 @@
+# Explicação do Projeto
+
+O simulador funciona por meio de um menu principal executado dentro de um laço `do while`.
+
+Antes de acessar o menu, o usuário precisa informar uma senha. O sistema permite até três tentativas. Caso a senha esteja incorreta nas três tentativas, o acesso é bloqueado.
+
+Após o login, o usuário pode consultar saldo, realizar depósitos, saques, transferências e visualizar o extrato.
+
+O saque possui validações importantes:
+
+- O valor precisa ser maior que zero.
+- O valor não pode ser maior que o saldo.
+- O valor precisa respeitar o limite diário.
+- O valor precisa ser múltiplo de 10.
+- O sistema simula a entrega de notas.
+
+O extrato é armazenado em um vetor de strings, onde cada operação realizada é registrada.
+
+Desenvolvido por Leonardo Taleb Contini.
