@@ -1,30 +1,29 @@
-# Simulador de Caixa Eletrônico em C
+# ATM Simulator in C
 
-Este projeto é um simulador de caixa eletrônico desenvolvido em linguagem C.  
-O sistema permite autenticação por senha, consulta de saldo, depósito, saque, transferência, extrato e controle de limite diário de saque.
+This project is an ATM simulator developed in the C programming language. The system allows password authentication, balance inquiry, deposit, withdrawal, transfer, statement, and daily withdrawal limit control.
 
-## Funcionalidades
+## Features
 
-- Login com senha
-- Bloqueio após 3 tentativas incorretas
-- Consulta de saldo
-- Depósito
-- Saque com validação de saldo
-- Simulação de notas de R$100, R$50, R$20 e R$10
-- Transferência para outra conta
-- Extrato de operações
-- Limite diário de saque
-- Validação de valores inválidos
+- Password login
+- Lockout after 3 incorrect attempts
+- Balance inquiry
+- Deposit
+- Withdrawal with balance validation
+- Simulation of R$100, R$50, R$20 and R$10 bills
+- Transfer to another account
+- Transaction statement
+- Daily withdrawal limit
+- Validation of invalid amounts
 
-## Tecnologias utilizadas
+## Technologies used
 
-- Linguagem C
-- Compilador GCC
-- Terminal / Prompt de Comando
+- C programming language
+- GCC compiler
+- Terminal / Command Prompt
 
-## Como executar
+## How to run
 
-Clone o repositório:
+Clone the repository:
 
 ```bash
-git clone https://github.com/seu-usuario/simulador-caixa-eletronico-c.git
+git clone https://github.com/your-username/simulador-caixa-eletronico-c.git
